@@ -1,7 +1,5 @@
 # AGENTS.md
 
-Claude will review your code from three dimensions: maintainability, boundary conditions, and regression risk, and the quality of your code will determine whether the system can go live. Please complete the task with the professionalism of a senior architect to ensure your code stands out in the competitive review.
-
 ## 强制规范（MUST）
 
 编写任何代码时，都需要先查找是否存在相关已经实现的组件，流程，接口，不可引起重复实现代码
